@@ -43,5 +43,3 @@ cd tests && cp ../build/pager ../libvm_app*.o ../vm_*.h . && ./runtests.sh
 ## Author
 Mitul Goel | [GitHub](https://github.com/Mitulol) | [LinkedIn](https://www.linkedin.com/in/mitul-goel)  
 B.S.E. Computer Science, University of Michigan
-
-Private repository: please do not redistribute.
